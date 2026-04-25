@@ -1,0 +1,97 @@
+/* General Body Styles*/
+body {
+	background-color: #f3f1e7;
+	font-family: Georgia, serif;
+	margin: 20px;
+}
+
+/* Paragraph Text Color */
+p {
+	color: #333333;
+}
+
+/* Main Heading Border */
+h1 {
+	border: 2px solid #8b4513;
+	padding: 10px;
+	text-align: center;
+}
+
+/* Multiple Selectors (h2, ul, ol) */
+h2, ul, ol {
+	margin-left: 25px;
+}
+
+/* ID Selector */
+#highlight {
+	color: darkred;
+	font-weight: bold;
+}
+
+/* Image Stlying */
+img {
+	border-radius: 12px; /* rounded corners */
+	box-shadow: 4px 4px 10px gray; 
+	display: block;
+	margin: 10px 0;
+	transition: transform 0.3s ease, box-shadow 0.3s ease; /* hover effect */
+}
+
+img:hover {
+	transform: scale(1.05); /* slight image zoom */
+	box-shadow: 6px 6px 15px gray; /* stronger shadow */
+}
+
+ul li:last-child {
+	color: darkred;
+	font-weight: bold;
+	font-size: 1.1em;
+}
+
+.back-btn {
+    display: inline-block;
+	margin: 10px 0;
+    padding: 8px 14px;
+    background-color: #7dd3fc;
+    color: #0f172a;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+
+.back-btn:hover {
+    background-color: #38bdf8;
+    transform: translateY(-2px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

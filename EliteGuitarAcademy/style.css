@@ -1,0 +1,194 @@
+body {
+	font-family: 'Poppins', sans-serif;
+	margin: 0;
+	background-color: #f4f4f4;
+	color: #333333;
+}
+
+
+.navbar {
+	background-color: #1e2a38;
+	padding: 15px;
+	text-align: center;
+}
+
+.nav-button {
+	color: #ffffff;
+	text-decoration: none;
+	padding: 10px 20px;
+	margin: 5px;
+	display: inline-block;
+	border: 1px solid #ffffff;
+	border-radius: 5px;
+	transition: 0.3s;
+}
+
+.nav-button:hover {
+	background-color: #ffffff;
+	color: #1e2a38;
+}
+
+
+.header {
+	text-align: center;
+	padding: 30px 20px;
+}
+
+h1 {
+	font-weight: 600;
+	margin-bottom: 10px;
+}
+
+h2 {
+	font-weight: 500;
+	margin-top: 20px;
+}
+
+.instructor-name {
+	font-size: 22px;
+	font-weight: 400;
+	color:#555555;
+}
+
+
+
+.content {
+	max-width:900px;
+	margin: auto;
+	padding: 40px 20px;
+	line-height: 1.6;
+}
+
+
+
+.highlight {
+	color: #b22222;
+	font-weight: 600;
+}
+
+
+.main-image {
+	width: 100%;
+	margin: 20px 0;
+	border-radius: 8px;
+}
+
+.float-image {
+	width: 250px;
+	float: right;
+	margin: 0 0 20px 20px;
+	border-radius: 8px;
+}
+
+
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 25px 0;
+}
+
+th {
+	background-color: #1e2a38;
+	color: #ffffff;
+	padding: 10px;
+}
+
+td {
+	border: 1px solid #cccccc;
+	padding: 10px;
+	text-align: center;
+}
+
+tr:nth-child(even) {
+	background-color: #f2f2f2;
+}
+
+
+
+form {
+	margin-top:20px;
+}
+
+label {
+	font-weight:500;
+	display: block;
+	margin-top: 15px;
+}
+
+input,
+select {
+	width: 100%;
+	padding: 10px;
+	margin-top: 5px;
+	margin-bottom: 15px;
+	border: 1px solid #cccccc;
+	border-radius: 5px;
+	font-family: 'Poppins', sans-serif;
+}
+
+input:focus,
+select:focus {
+	outline: none;
+	border-color: #1e2a38;
+}
+
+
+.submit-btn {
+	background-color: #1e2a38;
+	color: #ffffff;
+	padding: 12px;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+	width: 100%;
+	font-size: 16px;
+	transition: 0.3s;
+}
+
+.submit-btn:hover {
+	background-color: #333333;
+}
+
+.back-btn {
+        margin-right: 15px;
+        padding: 6px 12px;
+        background-color: #7dd3fc;
+        color: #0f172a;
+        text-decoration: none;
+        border-radius: 6px;
+        font-size: 0.9rem;
+        transition: 0.2s ease;
+		display: inline-block;
+		border: none;
+}
+
+.back-btn:hover {
+        background-color: #38bdf8;
+        color: #0f172a;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

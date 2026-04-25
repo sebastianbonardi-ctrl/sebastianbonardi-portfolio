@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Interactive Greeting Page</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <a href="../index.html" class="back-btn">
+        ↩ Return to Portfolio
+        </a>
+
+        <h1 id="hello">Hello User!</h1>
+
+        <p id="brief">
+            Customize your interactive greeting page by entering your name, writing a message, and choosing a background color.
+        </p>
+
+        <p><em>Fill in the fields below and click submit to generate a personalized message.</em></p>
+
+        <h2>Customize Your Page</h2>
+
+        <label>Enter your name:</label><br>
+        <input type="text" id="nameBox"><br><br>
+
+        <label>Enter a brief message:</label><br>
+        <input type="text" id="infoBox"><br>
+        <small id="charCount">0 characters</small>
+        <br><br>
+
+        <label>Select background color:</label>
+        <select id="background">
+            <option value="green">Green</option>
+            <option value="orange">Orange</option>
+            <option value="purple">Purple</option>
+            <option value="yellow">Yellow</option>
+            <option value="red">Red</option>
+            <option value="blue">Blue</option>
+            <option value="magenta">Magenta</option>
+        </select>
+
+        <br><br>
+
+        <button onclick="enter()">Submit</button>
+
+        <br><br>
+
+        <label>Add a To Do item:</label><br>
+        <input type="text" id="todoInput"><br><br>
+
+        <button onclick="addTodo()">Add Task</button>
+
+        <ol id="todoList"></ol>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
